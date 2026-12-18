@@ -1,0 +1,21 @@
+
+{
+  "train_csvfile": "LDV_train.csv",
+  "test_csvfile": "LDV_validation.csv",
+  "csvfile": "LDV_test.csv",
+
+  "P5": "P5",
+  "P10": "P10",
+  "P16": "P16",
+  "P50": "P50",
+  "P84": "P84",
+  "P90": "P90",
+
+  "res_folder": "LDV_baseline",
+  "name": "LDV_v3_finaltest",
+
+  "greyscale": true,
+  "dropout": 0.25,
+  "scale": false
+}
+  

@@ -1,0 +1,22 @@
+# Conditional Generative CNN — Lac des Vaux
+# Original recorded environment: Python 3.14.2, PyTorch 2.15.0 (Apple MPS).
+# Other dependency versions were not recorded in the available configuration.
+
+# Numerical computing and statistical analysis
+numpy
+pandas
+scipy
+
+# Visualisation
+matplotlib
+
+# Image loading and augmentation
+Pillow
+scikit-image
+
+# Deep learning
+torch==2.15.0
+
+# Jupyter / VS Code notebook execution
+ipython
+ipykernel
